@@ -64,7 +64,7 @@
     "@types/node": "^25.6.0",
     "@vitest/coverage-v8": "^4.1.1",
     "dts-bundle-generator": "^9.5.1",
-    "ejs": "^5.0.2",
+    "ejs": "^6.0.1",
     "eslint": "^10.1.0",
     "fast-check": "^4.6.0",
     "husky": "^9.1.7",
