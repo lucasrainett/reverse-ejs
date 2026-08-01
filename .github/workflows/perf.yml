@@ -41,7 +41,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           # depth: 0 so we have history back to the merge base for the PR
           # guard step below (`git diff origin/<base>...HEAD`). Also lets the
@@ -87,7 +87,7 @@ jobs:
 
       - uses: pnpm/action-setup@v6
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           # Pinned exact version — V8 changes between Node versions affect
           # regex-engine limits directly. Bump deliberately, not by drift.
